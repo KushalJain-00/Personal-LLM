@@ -117,10 +117,6 @@ Icon?
 *.sqlite
 *.sqlite3
 
-# Custom artifacts
-Plots/**
-Learning Material/**
-
 # Temporary files
 *.tmp
 *.temp
